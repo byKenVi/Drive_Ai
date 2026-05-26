@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"e:\\\\Web_Project\\\\node_Express-dev\\\\drive_AI\\\\backend\\\\services\\\\geminiService.js\")",
+      "Bash(npm install *)"
+    ]
+  }
+}
